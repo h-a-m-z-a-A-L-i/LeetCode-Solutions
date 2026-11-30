@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0746-min-cost-climbing-stairs](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Two Pointers
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 ## String
 |  |
 | ------- |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Backtracking
 |  |
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Trie
@@ -409,4 +413,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0561-array-partition) |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 <!---LeetCode Topics End-->
