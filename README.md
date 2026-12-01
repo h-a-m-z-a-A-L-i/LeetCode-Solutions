@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+| [0624-maximum-distance-in-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0746-min-cost-climbing-stairs](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Two Pointers
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0611-valid-triangle-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+| [0624-maximum-distance-in-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0680-valid-palindrome-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Trie
