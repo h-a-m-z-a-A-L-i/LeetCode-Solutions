@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0541-reverse-string-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0649-dota2-senate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Dynamic Programming
 |  |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0624-maximum-distance-in-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0646-maximum-length-of-pair-chain) |
+| [0649-dota2-senate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0860-lemonade-change) |
 ## Trie
@@ -425,4 +427,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+## Queue
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
