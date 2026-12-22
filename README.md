@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0324-wiggle-sort-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0324-wiggle-sort-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0324-wiggle-sort-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
