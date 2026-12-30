@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0355-design-twitter](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0355-design-twitter) |
 ## Math
 |  |
 | ------- |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0299-bulls-and-cows](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0299-bulls-and-cows) |
 | [0349-intersection-of-two-arrays](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0355-design-twitter](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -504,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0355-design-twitter](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 ## Queue
 |  |
@@ -526,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0355-design-twitter](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0355-design-twitter) |
 ## Doubly-Linked List
 |  |
 | ------- |
