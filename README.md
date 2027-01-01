@@ -205,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0355-design-twitter](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0355-design-twitter) |
 | [0383-ransom-note](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -503,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0621-task-scheduler) |
 ## Heap (Priority Queue)
@@ -514,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0649-dota2-senate](https://github.com/h-a-m-z-a-A-L-i/LeetCode-Solutions/tree/master/0649-dota2-senate) |
 ## Union-Find
 |  |
